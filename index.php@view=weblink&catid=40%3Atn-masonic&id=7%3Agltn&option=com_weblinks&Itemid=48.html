@@ -1,0 +1,31 @@
+<script>
+var isMobile = {
+    Android: function() {
+        return navigator.userAgent.match(/Android/i);
+    },
+    BlackBerry: function() {
+        return navigator.userAgent.match(/BlackBerry/i);
+    },
+    iOS: function() {
+        return navigator.userAgent.match(/iPhone|iPad|iPod/i);
+    },
+    Opera: function() {
+        return navigator.userAgent.match(/Opera Mini/i);
+    },
+    Windows: function() {
+        return navigator.userAgent.match(/IEMobile/i);
+    },
+    any: function() {
+        return (isMobile.Android() || isMobile.BlackBerry() || isMobile.iOS() || isMobile.Opera() || isMobile.Windows());
+    }
+};
+
+if( isMobile.any() ) {
+	//alert('I am mobile.')
+	window.location = "main/GLTN-mobile-page.asp?P=1"
+}
+else {
+	//alert('Please use a Smartphone, Otherwise you will be redirected to the main site.')
+ 	window.location = "main/GLTN-Home.asp?p=1"
+ }
+</script>
