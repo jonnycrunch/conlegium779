@@ -1,0 +1,413 @@
+/* COLOR REFERENCE
+redbackground: #7F262F
+goldColor: #FFD56B
+goldBackground: #DAB558
+*/
+
+/* Reset default browser styles */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/*
+GENERAL STYLES
+*/
+.flex {
+	display: flex;
+}
+.fdc{
+	display: flex;
+	flex-direction: column;
+}
+.jc{
+	justify-content: center;
+}
+.jsb{
+	justify-content: space-between;
+}
+.jsa{
+	justify-content: space-around;
+}
+.ac{
+	align-items: center;
+}
+.container{ 
+	max-width: 1280px;
+	width: 100%;
+}
+h1,h2{
+	font-family: "Aboreto", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+body {
+	font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+	line-height: 1.6;
+	background-color: #f4f4f4;
+	color: #333;
+}
+
+/************************************************************
+					HERO TOP SECTION STYLES 
+*************************************************************/
+.heroContainer{
+	height: 100vh;
+	align-items: flex-end;
+	max-height: 1000px;
+	min-height: 915px;
+}
+.heroContainer .heroTextHolder{
+	color: white;
+	width: 45%;
+	background-color: #7F262F;
+	border-top-right-radius: 15px;
+	padding: 40px 30px;
+}
+.heroTextHolder .mobileTitle{display: none;}
+.heroTextHolder h1{
+	font-size: 61px;
+	line-height: 73px;
+}
+.heroTextHolder h1 span:nth-child(2){ margin-left: 13%;}
+.heroTextHolder h1 span:nth-child(3){ margin-left: 26%;}
+.heroTextHolder h1 span:nth-child(4){ margin-left: 39%;}
+
+.navLinksContainer{ margin-top: 60px;}
+.navLinksContainer .navLink{ 
+	background-color: #5F1A21;
+	border: 2px solid #642221;
+	font-style: italic;
+	border-radius: 3px;
+	margin-bottom: 20px;
+	font-size: 22px;
+	padding: 7px 5px;
+	transition: all .3s ease;
+	cursor: pointer;
+	color: white;
+	text-decoration: none;
+}
+.navLink:hover{ 
+	background-color: #50161C;
+}
+.navLink span{ 
+	width: 80%;
+	text-align: center;
+	margin-right: 7px;
+}
+
+.heroContainer .heroImageHolder{
+	width: 55%;
+	justify-content: center;
+	row-gap: 25px;
+	margin-bottom: 3%;
+	height: 92%;
+	max-width: 660px;
+}
+.heroImageHolder .goldSeal{ width: 80%;}
+.heroImageHolder .cra_apron{width: 50%;}
+
+/************************************************************
+					ABOUT SECTION STYLES 
+*************************************************************/
+.aboutContainer{
+	color: white;
+	background-color: #7F262F;
+	padding: 40px 30px 80px;
+}
+.aboutContainer h2{ 
+	font-size: 45px;
+	text-align: center;
+}
+.attributeSection{
+	background-color: #5F1A21;
+	border-radius: 3px;
+	width: 48%;
+	padding: 30px 20px;
+	margin-top: 25px;
+}
+.attributeSection h3{ 
+	font-size: 25px;
+	margin-bottom: 15px;
+}
+.attributeSection p{ 
+	text-align: center;
+	font-weight: 300;
+	font-size: 18px;
+}
+
+/************************************************************
+					TIMELINE SECTION STYLES 
+*************************************************************/
+.timeLineSection{ margin-top: 30px;}
+.aboutContainer .timelineTitle{ display: none;}
+.timeLineSection .bar{
+	margin-top: 30px;
+	width: 100%;
+	height: 10px;
+	background-color: #5F1A21;
+	position: relative;
+}
+.timelineDot{
+	height: 20px;
+	width: 20px;
+	border-radius: 20px;
+	background-color: #5F1A21;
+	position: absolute;
+	top: -5px;
+}
+.timelineDot.start{ left: -5px;}
+.timelineDot.end{ right: -5px;}
+
+.timelineEvent{
+	width: 30%;
+	position: relative;
+	margin-top: -16px;
+	justify-content: start;
+}
+.timelineEvent .timelineDetail{
+	background-color: #5F1A21;
+	border-radius: 3px;
+	padding: 25px 25px 20px;
+	margin-top: -12px;
+	z-index: 1;
+	text-align: center;
+	font-weight: 300;
+	font-size: 18px;
+}
+.timelineEvent .date{z-index: 2;}
+.timelineEvent .date .triangle{
+	width: 0;
+	height: 0;
+	border-left: 10px solid transparent;
+	border-right: 10px solid transparent;
+	border-bottom: 19px solid #FFD56B;
+	border-radius: 4px;
+	margin-bottom: -3px;
+	margin-top: 10px;
+}
+.timelineEvent .date span{
+	background-color: #FFD56B;
+	color: #333;
+	padding: 2px 17px;
+	border-radius: 3px;
+	font-size: 16px;
+}
+
+.timelineEvent .eventDot{
+	height: 20px;
+	width: 20px;
+	border-radius: 20px;
+	background-color: #5F1A21;
+}
+
+/************************************************************ 
+					BOTTOM SECTION 
+*************************************************************/
+.bottomSection{
+	background: url("public/images/CRA_apron_centered.png");
+	background-position: center;
+	background-size: cover;
+	position: relative;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	padding: 6% 0;
+}
+.bottomSection .backgroundOpacity{
+	width: 100%;
+	z-index: 4;
+	height: 100%;
+	background: white;
+	opacity: .85;
+	position: absolute;
+}
+.bottomContainerHolder{
+	z-index: 4;
+	padding: 0 30px;
+}
+.bottomContainer{ 
+	width: 48%;
+}
+.bottomContainer h2{
+	font-size: 45px;
+	text-align: center;
+	line-height: 50px;
+	margin-bottom: 8px;
+}
+.bottomContainer .latoBold{
+	font-family: "Lato", sans-serif;
+	font-weight: bold;
+}
+.bottomContainer h2 br{ display: none;}
+.infoBackground{ 
+	padding: 12px;
+	border-radius: 3px;
+	width: 100%;
+}
+.infoBackground.yellow{ background-color: #FFD56B;}
+
+.infoHolder{
+	background-color: white;
+	padding: 15px;
+}
+.infoHolder .officerContainer { padding: 7px;}
+.infoHolder .officerContainer:nth-child(even){ background-color: #f4f4f4;}
+.infoHolder .titleHyphen{ 
+	width: 40%;
+	align-items: center;
+}
+.infoHolder .hyphen{ margin: 0 10px;}
+.infoHolder .title{
+	text-align: left;
+	font-weight: bold;
+}
+.infoHolder .name{
+	display: flex;
+	justify-content: flex-end;
+	text-align: right;
+	align-self: center;
+}
+.infoBackground.red{ 
+	background-color: #7F262F;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 20px;
+}
+.convoDesc{
+	color: white;
+	background-color: #5F1A21;
+	border-radius: 3px;
+	padding: 20px 12px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.convoDesc p{ 
+	text-align: center;
+	font-weight: 300;
+	font-size: 18px;
+}
+.convoDate{
+	background-color: white;
+	border-radius: 3px;
+	padding: 10px;
+}
+.convoDate .season{
+	font-style: italic;
+	font-size: 24px;
+	text-align: center;
+	margin-bottom: 10px;
+}
+.convoDate .month, .convoDate .dow, .convoDate .day{
+	font-weight: bold;
+	text-transform: uppercase;
+}
+.convoDate .month, .convoDate .dow{ font-size: 18px;}
+.convoDate .day{ 
+	font-size: 59px;
+	font-style: italic;
+	line-height: 52px;
+	margin-bottom: 5px;
+}
+
+@media screen and (max-width: 1126px) {
+	.bottomContainer h2 br{ display: unset;}
+}
+@media screen and (max-width: 1000px) {
+	.heroTextHolder h1 {
+    font-size: 5.8vw;
+	}
+}
+
+@media screen and (max-width: 900px) {
+	.heroContainer{ 
+		flex-direction: column-reverse; 
+		height: unset;
+		min-height: unset;
+	}
+	.heroContainer .heroTextHolder{
+		width: 100%;
+		border-top-left-radius: 15px;
+		display: flex;
+		flex-direction: column;
+		justify-content: space-around;
+		padding: 25px;
+		row-gap: 25px;
+	}
+	.heroContainer .heroTextHolder .desktopTitle{ display: none; }
+	.heroTextHolder .mobileTitle{
+		display: flex;
+		text-align: center;
+		font-size: 50px;
+		line-height: 60px;
+	}
+	.heroContainer .heroTextHolder h1 span{
+		margin-left: 15px;
+		flex-wrap: wrap;
+	}
+	.navLinksContainer{ margin-top: 0;}
+	.heroContainer .heroImageHolder{
+		flex-direction: row;
+		justify-content: space-around;
+		width: 100%;
+		max-width: unset;
+		height: 45%;
+		margin: 20px 0;
+	}
+	.heroContainer .heroImageHolder .goldSeal{ width: 43%;}
+	.heroContainer .heroImageHolder .cra_apron{ width: 35%;}
+
+
+	.attributeContainer{
+		flex-direction: column;
+	}
+	.attributeSection{ width: 100%;}
+
+	.bottomSection{ height: unset;}
+	.bottomContainerHolder{
+		flex-direction: column;
+		gap: 50px;
+		align-items: center;
+		padding: 50px 0;
+	}
+	.bottomContainer{ width: 90%;}
+	.bottomContainer h2 br {display: none;}
+}
+@media screen and (max-width: 820px) {
+	.aboutContainer .timelineTitle{ 
+		display: flex;
+		text-align: center;
+		font-size: 25px;
+		margin-top: 35px;
+	}
+	.timeLineSection{ 
+		flex-direction: row;
+	}
+	.timeLineSection .bar, .timelineEvent .eventDot, .timelineEvent .triangle{
+		display: none;
+	}
+	.timeLineDateContainer{
+		flex-direction: column;
+		gap: 50px;
+		margin-top: 15px;
+	}
+	.timeLineDateContainer .timelineEvent, .timelineDetail{
+		width: 100%;
+	}
+}
+@media screen and (max-width: 576px) {
+	.cra_apron{ display: none;}
+	.heroContainer .heroImageHolder { 
+		margin: 20px 0;
+		height: unset;
+	}
+	.heroContainer .heroImageHolder .goldSeal{ width: 65%; }
+	.heroTextHolder .mobileTitle{ 
+		font-size: clamp(16px, 10vw, 48px);
+		line-height: clamp(45px, 10vw, 60px);
+	}
+}
